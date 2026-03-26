@@ -1,0 +1,26 @@
+{
+  "workflow_name": "candidate_processing_pipeline",
+  "trigger": "new_candidate_submission",
+  "steps": [
+    {
+      "step": "validate_input",
+      "type": "validation"
+    },
+    {
+      "step": "enrich_data",
+      "type": "data_processing"
+    },
+    {
+      "step": "score_candidate",
+      "type": "ai_scoring"
+    },
+    {
+      "step": "store_result",
+      "type": "database"
+    },
+    {
+      "step": "notify_recruiter",
+      "type": "notification"
+    }
+  ]
+}
